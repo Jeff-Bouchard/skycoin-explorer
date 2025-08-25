@@ -36,7 +36,7 @@ export class FooterComponent {
     },
     */
     {
-        href: 'https://github.com/skycoin/skycoin',
+        href: 'https://github.com/privateness/privateness',
         img: 'github.svg',
     },
     /*
@@ -58,7 +58,7 @@ export class FooterComponent {
     },
     */
     {
-        href: 'https://t.me/Skycoin',
+        href: 'https://t.me/Privateness',
         img: 'telegram.svg',
     },
     /*

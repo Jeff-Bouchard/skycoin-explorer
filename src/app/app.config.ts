@@ -10,10 +10,10 @@
  * from the node.
  */
 export const CoinIdentifiers = {
-  fullName: 'Skycoin',
-  coinName: 'SKY',
-  HoursName: 'Coin Hours',
-  HoursNameSingular: 'Coin Hour',
+  fullName: 'Privateness',
+  coinName: 'PRIV',
+  HoursName: 'Privateness Hours',
+  HoursNameSingular: 'Privateness Hour',
 };
 
 /**
@@ -24,7 +24,7 @@ export const QrConfig = {
    * Prefix that will be added to the addresses in the QR codes, to identify what coin the address
    * is for. Corresponds to the BIP-21 specification.
    */
-  prefix: 'skycoin:',
+  prefix: 'privateness:',
 };
 
 /**
